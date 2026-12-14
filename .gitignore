@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env/
+*.secrets
+
+# Windows
+Thumbs.db
+Desktop.ini
+ehthumbs_thumbs.db
+
+# Task scheduler temp files
+*.xml

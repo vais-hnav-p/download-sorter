@@ -1,0 +1,35 @@
+# Download Sorter Configuration
+# This file is device-agnostic - the script auto-detects the current user's Downloads folder
+
+# Inactive window: when the script runs automatically (default: 10 PM - 6 AM)
+inactive_window:
+  start_time: "22:00"
+  end_time: "06:00"
+
+# Categories: file extensions and keywords for sorting
+# The script auto-detects your Downloads folder, so no need to set downloads_dir here
+categories:
+  Images:
+    extensions: [".jpg", ".jpeg", ".png", ".gif", ".webp"]
+    description: "Image files"
+  Videos:
+    extensions: [".mp4", ".mov", ".avi", ".mkv", ".wmv"]
+    description: "Video files"
+  PDFs:
+    extensions: [".pdf"]
+    description: "PDF documents"
+  Music:
+    extensions: [".mp3", ".wav", ".flac", ".m4a"]
+    description: "Audio files"
+  Archives:
+    extensions: [".zip", ".rar", ".7z", ".tar", ".gz"]
+    description: "Compressed archives"
+  Installers:
+    extensions: [".exe", ".msi", ".msixbundle"]
+    description: "Installer packages"
+  School:
+    keywords: ["school", "rubric", "project", "econ", "math", "english", "science", "physics", "biology", "chemistry", "history"]
+    description: "School-related files"
+  Docs:
+    extensions: [".txt", ".doc", ".docx", ".html"]
+    description: "Document files"
